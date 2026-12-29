@@ -1,0 +1,4 @@
+I started this project by inspecting the shape : (1904,693)
+i check the the categorial variables having  a percentage of missing value > 0 (462 NA): i get tumor_stage     3-gene_classifier_subtype   primary_tumor_laterality        neoplasm_histologic_grade     cellularity           mutation_count             er_status_measured_by_ihc        type_of_breast_surgery              tumor_size            cancer_type_detailed           tumor_other_histologic_subtype      oncotree_code            death_from_cancer
+To handle these missing values from categorials i decide to convert all the value in string  and replace NA by 'Unknown'
+To handle numerical missing values i replace NA in each column by the mean
